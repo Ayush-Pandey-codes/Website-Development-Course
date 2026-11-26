@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the food and atmosphere of Ravintola Himalayas in Helsinki.">
+    <meta name="theme-color" content="#493126">
+
+    <title>Gallery | Ravintola Himalayas</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+    <div class="container header-inner">
+
+        <a class="logo" href="index.html">
+            Ravintola <span>Himalayas</span>
+        </a>
+
+        <button class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mainNav">
+            ☰
+        </button>
+
+        <nav class="main-nav" id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="gallery.html" aria-current="page">Gallery</a>
+            <a href="reservations.html">Reservations</a>
+        </nav>
+
+    </div>
+</header>
+
+<main id="main">
+
+    <!-- PAGE INTRODUCTION -->
+    <section class="page-hero">
+        <div class="container">
+            <p class="eyebrow">A visual experience</p>
+            <h1>Our Gallery</h1>
+            <p>Discover delicious food, beautiful flavours and memorable moments.</p>
+        </div>
+    </section>
+
+    <!-- SLIDESHOW -->
+    <section class="section">
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">A closer look</p>
+                <h2>Food Highlights</h2>
+                <p>Explore some of our favourite dishes.</p>
+            </div>
+
+            <div class="gallery-slideshow">
+
+                <div class="gallery-slide active">
+                    <img src="images/food1.jpg"
+                         alt="Asian curry with rice">
+                    <div class="slide-caption">
+                        <h3>Delicious Curry</h3>
+                        <p>Rich flavours and aromatic spices.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-slide">
+                    <img src="images/food2.jpg"
+                         alt="Asian noodles with vegetables">
+                    <div class="slide-caption">
+                        <h3>Asian Noodles</h3>
+                        <p>Fresh ingredients and wonderful flavours.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-slide">
+                    <img src="images/food3.jpg"
+                         alt="Fresh colourful vegetable bowl">
+                    <div class="slide-caption">
+                        <h3>Fresh Ingredients</h3>
+                        <p>Beautiful food made with care.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-slide">
+                    <img src="images/food4.jpg"
+                         alt="Warm restaurant interior">
+                    <div class="slide-caption">
+                        <h3>Warm Atmosphere</h3>
+                        <p>A welcoming place to enjoy a meal.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="slideshow-controls">
+                <button type="button" id="previousSlide" class="btn btn-primary">
+                    ← Previous
+                </button>
+
+                <span id="slideCounter" aria-live="polite">1 / 4</span>
+
+                <button type="button" id="nextSlide" class="btn btn-primary">
+                    Next →
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PHOTO GALLERY -->
+    <section class="section section-light">
+        <div class="container">
+
+            <div class="section-heading">
+                <p class="eyebrow">Beautiful moments</p>
+                <h2>Explore Our Food</h2>
+            </div>
+
+            <div class="gallery-grid">
+
+                <figure class="gallery-card">
+                    <img src="images/food1.jpg"
+                         alt="Asian curry dish"
+                         loading="lazy">
+                    <figcaption>Fresh Asian Cuisine</figcaption>
+                </figure>
+
+                <figure class="gallery-card">
+                    <img src="images/food2.jpg"
+                         alt="Asian noodles"
+                         loading="lazy">
+                    <figcaption>Made with Care</figcaption>
+                </figure>
+
+                <figure class="gallery-card">
+                    <img src="images/food3.jpg"
+                         alt="Fresh vegetable bowl"
+                         loading="lazy">
+                    <figcaption>Fresh Ingredients</figcaption>
+                </figure>
+
+                <figure class="gallery-card">
+                    <img src="images/food4.jpg"
+                         alt="Restaurant interior"
+                         loading="lazy">
+                    <figcaption>Warm Atmosphere</figcaption>
+                </figure>
+
+                <figure class="gallery-card">
+                    <img src="images/food5.jpg"
+                         alt="Asian dumplings"
+                         loading="lazy">
+                    <figcaption>Delicious Flavours</figcaption>
+                </figure>
+
+                <figure class="gallery-card">
+                    <img src="images/food6.jpg"
+                         alt="Restaurant dining experience"
+                         loading="lazy">
+                    <figcaption>Dining Experience</figcaption>
+                </figure>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="section section-cta">
+        <div class="container">
+            <h2>Experience the Flavours</h2>
+            <p>We would love to welcome you to Ravintola Himalayas.</p>
+
+            <a href="reservations.html" class="btn btn-primary">
+                Book a Table
+            </a>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <p>© 2026 Ravintola Himalayas. Student website project.</p>
+        <a href="index.html">Back to Home</a>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
